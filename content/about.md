@@ -7,9 +7,9 @@ Tamana is a task-management project for bringing everyday responsibilities, dead
 
 ## What exists today
 
-The Stage 1 local app uses Python, FastAPI, and SQLite with direct, parameterized SQL. A separate static demo is available through GitHub Pages and saves tasks in the visitor's browser-local storage. The demo does not connect to the local API or database.
+The Stage 1 local app uses Python, FastAPI, and SQLite with direct, parameterized SQL. Its ten implemented API endpoints include account registration/login, JWT-protected task and profile operations, and administrator user listing. A separate static demo is available through GitHub Pages and saves tasks in the visitor's browser-local storage. The demo does not connect to the local API or database.
 
-SQLAlchemy, Pydantic, user accounts, and JWT authorization are proposed future work; they are not described as implemented features.
+SQLAlchemy and Pydantic are proposed Stage 2 improvements; account management and JWT authorization are already implemented in Stage 1.
 
 ## Project links
 

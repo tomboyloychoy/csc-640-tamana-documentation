@@ -1,6 +1,6 @@
 # Tamana project documentation
 
-This repository contains the Hugo documentation site for the Tamana CSC 640 semester project. It documents the project proposal, local setup, architecture and features, API implementation status, deployment notes, semester progress, and peer review.
+This repository contains the Hugo documentation site for the Tamana CSC 640 semester project. It documents the project proposal, local setup, architecture and features, the implemented API, and deployment notes.
 
 ## Preview and build the site
 
@@ -45,4 +45,8 @@ marp project-proposal.md --pdf --output project-proposal.pdf
 
 ## Application
 
-The Stage 1 application is maintained in the [Tamana task-management app repository](https://github.com/tomboyloychoy/csc-640-task-management-app). Its local API uses FastAPI and SQLite; its GitHub Pages demo is static and saves data in browser-local storage.
+The Stage 1 application is maintained in the [Tamana task-management app repository](https://github.com/tomboyloychoy/csc-640-task-management-app). Its local FastAPI and SQLite application implements ten APIs, including JWT authentication and user-scoped task management. The separate GitHub Pages demo is static and saves data in browser-local storage.
+
+## AI assistance disclosure
+
+An AI assistant accessed through the **Copilot SDK in VS Code** assisted with documentation drafting and revisions. The project authors are responsible for reviewing and verifying the submitted content.

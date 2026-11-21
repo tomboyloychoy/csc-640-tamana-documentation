@@ -13,11 +13,9 @@ Work, school, and household responsibilities are easy to lose track of when task
 - [**Project proposal**]({{< relref "proposal" >}}) — the problem, solution, project stages, and planned tools.
 - [**Setup instructions**]({{< relref "setup" >}}) — create the Python environment and run the local app.
 - [**Architecture and features**]({{< relref "architecture" >}}) — how the current app is organized and what is implemented.
-- [**API status**]({{< relref "api" >}}) — implemented endpoints and clearly marked future authentication work.
+- [**API reference**]({{< relref "api" >}}) — all ten implemented endpoints, authentication, inputs, and responses.
 - [**Deployment and automation**]({{< relref "deployment" >}}) — GitHub Pages, Docker, and CI/CD notes.
-- [**Progress and evidence**]({{< relref "progress" >}}) — semester milestones and a place for course evidence.
-- [**Peer review**]({{< relref "peer-review" >}}) — assigned peer feedback and response tracking.
 
 ## Current project
 
-The Stage 1 application uses Python, FastAPI, and SQLite with direct, parameterized SQL. A separate static demo is published with GitHub Pages; it stores tasks in the visitor's browser and does not share data with the local API. The proposed next stage evaluates SQLAlchemy and Pydantic. User accounts and JWT authorization remain planned, not implemented.
+The Stage 1 application uses Python, FastAPI, and SQLite with direct, parameterized SQL. Its ten implemented APIs include JWT authentication, per-user task management, profile operations, and administrator user listing. A separate static demo is published with GitHub Pages; it stores tasks in the visitor's browser and does not share data with the local API. The proposed next stage evaluates SQLAlchemy and Pydantic.

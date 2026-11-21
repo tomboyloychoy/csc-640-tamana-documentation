@@ -25,9 +25,7 @@ case "${1:-build}" in
       public/proposal/index.html \
       public/architecture/index.html \
       public/api/index.html \
-      public/deployment/index.html \
-      public/progress/index.html \
-      public/peer-review/index.html
+      public/deployment/index.html
     do
       if [ ! -s "$page" ]; then
         printf 'Error: expected generated page %s\n' "$page" >&2

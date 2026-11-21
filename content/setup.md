@@ -1,6 +1,6 @@
 ---
 title: "Setup and local development"
-description: "Run the Stage 1 FastAPI and SQLite application on your computer."
+description: "Configure and run the authenticated Stage 1 FastAPI and SQLite application."
 ---
 
 ## Requirements
@@ -19,7 +19,10 @@ From the application repository root, run:
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python -m uvicorn app.main:app --reload
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+# Replace the placeholder secret and optionally configure the admin account.
+notepad .env
+python -m uvicorn code.app.main:app --reload --env-file .env
 ```
 
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). The SQLite database is created automatically at `data/tamana.db` when the app starts. Stop the development server with `Ctrl+C`.
@@ -28,18 +31,23 @@ If PowerShell prevents environment activation, either enable script execution fo
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+# Replace the placeholder secret and optionally configure the admin account.
+notepad .env
+.\.venv\Scripts\python.exe -m uvicorn code.app.main:app --reload --env-file .env
 ```
 
 ## Run tests
 
-Install the development dependencies and run the test suite:
+Install the development dependencies and run the tests from the application repository root:
 
 ```powershell
 python -m pip install -r requirements-dev.txt
-python -m pytest
+python -m pytest -q
 ```
 
 ## Data and environment
 
-The local API persists data in SQLite at `data/tamana.db`; keep local database files out of commits unless test evidence explicitly requires a fixture. The documented setup does not require API keys or extra environment variables. The GitHub Pages demo uses browser-local storage instead, so its data is private to that browser and is not synchronized with the API or another device.
+The local API persists data in SQLite at `data/tamana.db`; keep local database files out of commits unless test evidence explicitly requires a fixture. The `.env.example` file lists settings for the JWT signing key, token lifetime, and optional administrator account. Set a strong private `TAMANA_SECRET_KEY` and, if provisioning an administrator, set both `TAMANA_ADMIN_USERNAME` and `TAMANA_ADMIN_PASSWORD` in `.env`. Never commit `.env` or use development fallback credentials outside local development.
+
+The local app requires registration and login before accessing tasks. The GitHub Pages demo uses browser-local storage instead, so its data is separate from the API and is not synchronized with another browser or device.

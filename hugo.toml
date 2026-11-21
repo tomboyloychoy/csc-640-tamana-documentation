@@ -4,7 +4,7 @@ title = "Tamana | Project Documentation"
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Project proposal, setup guide, architecture, API status, and semester evidence for Tamana."
+  description = "Project proposal, setup guide, architecture, API reference, and deployment notes for Tamana."
 
 [menu]
   [[menu.main]]
@@ -35,11 +35,3 @@ disableKinds = ["taxonomy", "term"]
     name = "Deployment"
     pageRef = "/deployment"
     weight = 7
-  [[menu.main]]
-    name = "Progress"
-    pageRef = "/progress"
-    weight = 8
-  [[menu.main]]
-    name = "Peer review"
-    pageRef = "/peer-review"
-    weight = 9
