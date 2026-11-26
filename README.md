@@ -1,6 +1,10 @@
 # Tamana project documentation
 
-This repository contains the Hugo documentation site for the Tamana CSC 640 semester project. It documents the project proposal, local setup, architecture and features, the implemented API, and deployment notes.
+This repository contains a Hugo guide to building quality software for future team members, using
+the Tamana CSC 640 semester project as an example. Start with
+[`content/quality-software.md`](./content/quality-software.md) for quality attributes, an
+acceptance criterion, and a practical improvement cycle. The site also contains the project
+proposal, setup, architecture, API, and deployment reference pages.
 
 ## Preview and build the site
 

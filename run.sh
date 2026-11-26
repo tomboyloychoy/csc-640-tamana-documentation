@@ -20,6 +20,7 @@ case "${1:-build}" in
     hugo --minify "$@"
     for page in \
       public/index.html \
+      public/quality-software/index.html \
       public/about/index.html \
       public/setup/index.html \
       public/proposal/index.html \

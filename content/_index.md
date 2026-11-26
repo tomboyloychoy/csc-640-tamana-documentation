@@ -1,13 +1,18 @@
 ---
-title: "Tamana"
-description: "A task-management app for bringing everyday responsibilities, deadlines, and priorities into one place."
+title: "Building quality software with Tamana"
+description: "A guide for future team members to understand, build, and evaluate quality software."
 ---
 
-## Why Tamana?
+## Start with quality
 
-Work, school, and household responsibilities are easy to lose track of when tasks and deadlines live in different places. Tamana gives people one place to organize tasks, set due dates and priorities, and see what needs attention.
+Quality software addresses real needs and remains reliable, secure, usable, and practical to
+change. This guide uses Tamana, a task-management semester project, to connect those ideas to
+concrete requirements and verification. Start with [**Building quality software**]({{< relref "quality-software" >}})
+to learn the attributes, a sample criterion, and a cycle for improving a product.
 
-## Project guide
+## Tamana project reference
+
+Use these pages for project context and implementation reference:
 
 - [**About Tamana**]({{< relref "about" >}}) — project purpose, links, and implementation status.
 - [**Project proposal**]({{< relref "proposal" >}}) — the problem, solution, project stages, and planned tools.
@@ -16,6 +21,6 @@ Work, school, and household responsibilities are easy to lose track of when task
 - [**API reference**]({{< relref "api" >}}) — all ten implemented endpoints, authentication, inputs, and responses.
 - [**Deployment and automation**]({{< relref "deployment" >}}) — GitHub Pages, Docker, and CI/CD notes.
 
-## Current project
-
-The Stage 1 application uses Python, FastAPI, and SQLite with direct, parameterized SQL. Its ten implemented APIs include JWT authentication, per-user task management, profile operations, and administrator user listing. A separate static demo is published with GitHub Pages; it stores tasks in the visitor's browser and does not share data with the local API. The proposed next stage evaluates SQLAlchemy and Pydantic.
+The project pages describe the Stage 1 baseline. Consult the
+[application repository](https://github.com/tomboyloychoy/csc-640-task-management-app) for the
+latest implementation and verification evidence.
