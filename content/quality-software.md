@@ -28,6 +28,66 @@ These attributes can compete. For example, stricter input checks can prevent inv
 also make a form harder to use if the error messages are unclear. A team should explain its
 choices and check the effects on the people using and maintaining the product.
 
+## Docker and environment consistency
+
+A common source of defects is environment drift: a developer, CI runner, and production host
+may use different Python versions, system libraries, or package versions. Docker can reduce this
+risk by packaging the application, runtime, and dependencies in an image built from a
+version-controlled Dockerfile. Containers started from the same image use the same packaged
+software, making failures easier to reproduce and reducing "works on my machine" discrepancies.
+This supports reliability, maintainability, and repeatable delivery; it does not by itself prove
+functional correctness or security.
+
+An image is not automatically reproducible just because a Dockerfile exists. Image tags can
+change, and unpinned package downloads can resolve to different versions. Pin the base image by
+digest and application dependencies to specific versions, control other build inputs, and make
+build steps deterministic when reproducible builds are required. Review and update those pins
+regularly to receive security fixes. Docker's guidance on
+[reproducible builds](https://docs.docker.com/build/building/reproducible-builds/) and
+[image best practices](https://docs.docker.com/build/building/best-practices/) explains these
+tradeoffs.
+
+For deployment, build and test an image in CI, then promote the **same image digest** to staging
+and production instead of rebuilding separately or installing dependencies on each host. An image
+digest identifies the image content; a mutable tag alone does not. Keep environment-specific
+configuration outside the image and record the source revision, image digest, test results, and
+deployment configuration for traceability. This follows the separation of
+[build, release, and run](https://www.12factor.net/build-release-run).
+
+Production containers also require operational controls:
+
+- Review and update pinned images and dependencies regularly for security fixes. Scan images,
+  use a minimal runtime image, and run as a non-root user where practical.
+- Supply secrets through the deployment platform's secret management rather than embedding them
+  in the image or source. For secrets needed during a build, use
+  [build secret mounts](https://docs.docker.com/build/building/secrets/), not Dockerfile `ARG`
+  or `ENV`.
+- Place persistent data on appropriate storage. A container's writable layer is removed with the
+  container; [Docker volumes](https://docs.docker.com/engine/storage/volumes/) can outlive it,
+  but are not backups and a local volume is not automatically shared across hosts. Test backup,
+  restore, and storage permissions.
+- Monitor application health and logs, and test the configuration, network access, and resource
+  limits of the target environment.
+
+The image does not eliminate all environment differences: host kernel and CPU architecture,
+runtime configuration, secrets, mounted data, network services, and resource limits can still
+affect behavior. A container is not a substitute for tests, vulnerability management, backups,
+or production monitoring.
+
+### Example acceptance check
+
+The following is an example of a check a team can apply to a containerized application, not a
+recorded result:
+
+1. Build an image in CI from a named source revision and record its image digest.
+2. Run the existing application tests in a containerized test environment with the same pinned
+   runtime and dependencies, and smoke-test the built application image.
+3. Start that same image digest on two supported, clean hosts with the same non-secret
+   configuration. Verify that both expose the application and pass the same representative
+   user scenario.
+4. Record the image digest, host architectures, configuration, commands, and results. A pass is
+   evidence for these hosts and scenarios, not a guarantee of identical behavior everywhere.
+
 ## Turn a quality goal into a check
 
 An ambition such as "the app is secure" is too broad to verify in one test. Instead, choose a
