@@ -7,8 +7,8 @@ description: "A guide for future team members to understand, build, and evaluate
 
 Quality software addresses real needs and remains reliable, secure, usable, and practical to
 change. This guide uses Tamana, a task-management semester project, to connect those ideas to
-concrete requirements and verification. Start with [**Building quality software**]({{< relref "quality-software" >}})
-to learn the attributes, a sample criterion, and a cycle for improving a product.
+concrete requirements and verification. Start with [**Building quality software**]({{< relref "quality-software/_index.md" >}})
+to explore quality goals and find ten chapters from requirements through maintenance.
 
 ## Tamana project reference
 

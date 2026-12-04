@@ -8,5 +8,12 @@
     <div class="prose">
       {{ .Content }}
     </div>
+    {{ if eq .Section "quality-software" }}
+      <nav class="chapter-navigation" aria-label="Chapter navigation">
+        <a href="{{ .CurrentSection.RelPermalink }}">All chapters</a>
+        {{ with .NextInSection }}<a href="{{ .RelPermalink }}">Previous · {{ .Title }}</a>{{ end }}
+        {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">Next · {{ .Title }}</a>{{ end }}
+      </nav>
+    {{ end }}
   </article>
 {{ end }}

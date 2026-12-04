@@ -183,6 +183,13 @@ h1, h2, h3 { line-height: 1.2; }
 .prose th { background: var(--highlight); }
 .prose blockquote { margin-left: 0; padding: .1rem 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
 
+.chapter-navigation {
+  justify-content: flex-start;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;

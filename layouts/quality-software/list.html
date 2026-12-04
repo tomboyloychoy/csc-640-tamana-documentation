@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <article class="document">
+    <header class="page-heading">
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+    </header>
+    <div class="prose">
+      <h2>Guide chapters</h2>
+      <ol>
+        {{ range .RegularPages.ByWeight }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ .Description }}</li>
+        {{ end }}
+      </ol>
+      {{ .Content }}
+    </div>
+  </article>
+{{ end }}
