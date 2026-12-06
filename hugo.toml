@@ -1,6 +1,6 @@
 baseURL = "https://tomboyloychoy.github.io/csc-640-tamana-documentation/"
 languageCode = "en-us"
-title = "Building Quality Software | Tamana"
+title = "Building Quality Software"
 disableKinds = ["taxonomy", "term"]
 
 [params]
@@ -15,27 +15,3 @@ disableKinds = ["taxonomy", "term"]
     name = "Quality guide"
     pageRef = "/quality-software"
     weight = 2
-  [[menu.main]]
-    name = "About"
-    pageRef = "/about"
-    weight = 3
-  [[menu.main]]
-    name = "Setup"
-    pageRef = "/setup"
-    weight = 4
-  [[menu.main]]
-    name = "Proposal"
-    pageRef = "/proposal"
-    weight = 5
-  [[menu.main]]
-    name = "Architecture"
-    pageRef = "/architecture"
-    weight = 6
-  [[menu.main]]
-    name = "API"
-    pageRef = "/api"
-    weight = 7
-  [[menu.main]]
-    name = "Deployment"
-    pageRef = "/deployment"
-    weight = 8

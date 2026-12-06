@@ -17,3 +17,5 @@ Trace a task update through the React workspace, FastAPI route, Pydantic schema,
 ### Check your work
 
 Identify which parts would change for a new editable field and which should stay stable. For scalability, describe an expected workload, then measure latency and errors under that load before proposing a storage or deployment change. A component split can improve maintainability even when capacity is still unmeasured.
+
+For a smaller design comparison, trace how the [HW3 Todo case study]({{< relref "coding-standards.md#hw3-case-study-one-todo-app-three-levels-of-abstraction" >}}) moves UI synchronization from explicit DOM updates to React state and components while keeping the same requirements.

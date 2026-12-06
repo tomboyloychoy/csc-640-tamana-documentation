@@ -18,16 +18,12 @@ case "${1:-build}" in
       shift
     fi
     hugo --minify "$@"
-    for page in \
-      public/index.html \
-      public/quality-software/index.html \
-      public/about/index.html \
-      public/setup/index.html \
-      public/proposal/index.html \
-      public/architecture/index.html \
-      public/api/index.html \
-      public/deployment/index.html
+    for source in content/_index.md content/quality-software/*.md
     do
+      case "$source" in
+        */_index.md) page="public/${source#content/}"; page="${page%_index.md}index.html" ;;
+        *) page="public/${source#content/}"; page="${page%.md}/index.html" ;;
+      esac
       if [ ! -s "$page" ]; then
         printf 'Error: expected generated page %s\n' "$page" >&2
         exit 1

@@ -131,7 +131,7 @@ h1, h2, h3 { line-height: 1.2; }
   gap: 1rem;
 }
 
-.home-content > h2, .home-content > p:first-of-type {
+.home-content > h2, .home-content > p {
   grid-column: 1 / -1;
 }
 
