@@ -10,7 +10,7 @@ Use a unit test for isolated behavior, an integration test for interactions such
 
 ### Compare checks in HW3
 
-The [HW3 checks]({{< relref "coding-standards.md#follow-one-acceptance-rule-across-the-versions" >}}) exercise the Clear Completed rule at two levels. The isolated check evaluates which tasks the filter keeps. The functional check clicks the control in the browser and verifies the remaining rows, count, and disabled state. All three implementations use the same expected behavior so the comparison measures a shared requirement. [HW3 feature criteria](https://github.com/tomboyloychoy/csc-640-hw3/blob/a7096f55dd0075f1ed661c1b72e0f314a9aa18be/HW3.md)
+The [HW3 checks]({{< relref "coding-standards.md#follow-one-acceptance-rule-across-the-versions" >}}) exercise the Clear Completed rule at two levels. The isolated check evaluates which tasks the filter keeps. The functional check clicks the control in the browser and verifies the remaining rows, count, and disabled state. All three implementations use the same expected behavior so the comparison measures a shared requirement.
 
 ## HW4 case study: Preserve behavior through a redesign
 
