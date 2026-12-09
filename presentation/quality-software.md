@@ -65,7 +65,7 @@ Nga Phan · CSC 640
 
 **Evidence:** 12 isolated filter checks passed. All three apps also passed the same F1-F5 browser flow in Chrome.
 
-[HW3 source](https://github.com/tomboyloychoy/csc-640-hw3/blob/a7096f55dd0075f1ed661c1b72e0f314a9aa18be/README.md) · [Course Todo slides](https://github.com/nkuase/csc640/blob/main/pdf/2%20High%20level%20languages%20-%20Todo%20app/todo-app.pdf)
+Sources: HW3 (Todo app assignment and implementation) · [Course Todo slides](https://github.com/nkuase/csc640/blob/main/pdf/2%20High%20level%20languages%20-%20Todo%20app/todo-app.pdf)
 
 ---
 

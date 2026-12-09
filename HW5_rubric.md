@@ -24,7 +24,7 @@ HW5 is your Quality Software documentation for future team members: a Hugo repor
 - Author/name: Nga Phan
 - Report (github.io link, built with Hugo): [Building Quality Software](https://tomboyloychoy.github.io/csc-640-tamana-documentation/)
 - Presentation (GitHub link to the Marp source and PDF): [Marp source](https://github.com/tomboyloychoy/csc-640-tamana-documentation/blob/main/presentation/quality-software.md) / [PDF](https://github.com/tomboyloychoy/csc-640-tamana-documentation/blob/main/presentation/quality-software.pdf)
-- HW3/HW4 evidence links: [HW3 implementation](https://github.com/tomboyloychoy/csc-640-hw3/blob/a7096f55dd0075f1ed661c1b72e0f314a9aa18be/README.md) / [HW4 comparison](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/comparison.md) / [HW4 acceptance results](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/tests/acceptance.md)
+- HW3/HW4 evidence links: HW3 / [HW4 comparison](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/comparison.md) / [HW4 acceptance results](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/tests/acceptance.md)
 - Revision history links: [Guide revision history](https://github.com/tomboyloychoy/csc-640-tamana-documentation/commits/main/)
 
 ---
