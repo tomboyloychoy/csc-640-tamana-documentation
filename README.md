@@ -40,5 +40,4 @@ added the HW3 comparison and completed the site cleanup.
 ## AI assistance disclosure
 
 AI assistance through the **Copilot SDK in VS Code** and **OpenAI Codex** supported documentation
-drafting and revisions. The project authors are responsible for reviewing and verifying the
-submitted content.
+drafting and revisions. The author have reviewed and verified the submitted content
