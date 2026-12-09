@@ -16,6 +16,15 @@ For a team that needs the exact tested artifact at release time, build and test 
 
 Use the course's Node.js and Nginx Compose example to identify three distinct jobs: building an application image, starting services, and configuring how requests reach the app. Then read Tamana's Compose file and locate its image build, readiness check, and persistent storage. That comparison helps explain which settings travel with an image and which settings belong to the environment where it runs. [Docker usage slides](https://github.com/nkuase/ase285/blob/main/module3/pdf/devops/3%20docker_usage.pdf) / [Course Compose example](https://github.com/nkuase/ase285/blob/main/module3/code/devops/docker_ideas/docker-compose.yml)
 
+### Follow Tamana's release checks
+
+1. **Build and start.** The CI script creates a disposable Compose project and runs `setup.sh` to build and start the application. Compose uses `/healthz` for readiness and mounts a named volume for SQLite.
+2. **Check the API contract.** A separate Docker acceptance image runs the shared pytest suite with temporary databases. The recorded December 8 run reported **11 passes and one deprecation warning**.
+3. **Check the running service.** The script makes HTTP requests against the Compose app and records a test task's ID. It recreates the container, waits for readiness, and checks that the task is still present on the same volume.
+4. **Publish after checks pass.** The Pages job publishes the static demo and Hugo docs. The optional self-hosted API job rebuilds the app from the tested commit. Promoting a tested image digest would give the release a stronger link to the exact artifact checked in CI.
+
+[Tamana container verification script](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/.github/scripts/test-container.sh) / [Docker acceptance output](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/tests/results/latest.txt) / [Tamana CI workflow](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/.github/workflows/ci.yml)
+
 ### Check your work
 
-Record the source revision, image digest, configuration, and smoke-test results. Verify readiness on a clean host and rerun a representative task flow after recreating the container. For broader portability evidence, repeat the check with the same image digest on a second supported host. Tamana separately recorded 11 passing acceptance tests and one warning in an isolated acceptance image. The Compose checks exercise the running service and its volume. [Docker acceptance output](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/tests/results/latest.txt) / [Compose configuration](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/compose.yaml)
+Record the source revision, image digest, configuration, and smoke-test results. For broader portability evidence, repeat the check with the same image digest on a second supported host. Plan a separate database backup and restore exercise to verify recovery after volume loss. [Compose configuration](https://github.com/tomboyloychoy/csc-640-task-management-app/blob/main/compose.yaml)

@@ -25,6 +25,18 @@ GitHub Actions uses the same check before publishing the site.
 See the application repository for the current setup and API guides, implementation, and
 recorded acceptance results. [Tamana project](https://github.com/tomboyloychoy/csc-640-task-management-app)
 
+## HW5 deliverables
+
+- [Published Hugo report](https://tomboyloychoy.github.io/csc-640-tamana-documentation/)
+- [Marp presentation source](presentation/quality-software.md) and [exported PDF](presentation/quality-software.pdf)
+- [Submission rubric](HW5_rubric.md) and [repository revision history](https://github.com/tomboyloychoy/csc-640-tamana-documentation/commits/main/)
+
+The [November 25 revision](https://github.com/tomboyloychoy/csc-640-tamana-documentation/commit/f2b3055)
+reframed the site as a quality guide. The [November 28 revision](https://github.com/tomboyloychoy/csc-640-tamana-documentation/commit/70756ff)
+added the Docker rationale. The [December 3 revision](https://github.com/tomboyloychoy/csc-640-tamana-documentation/commit/779eeed)
+introduced the ten chapters, and the [December 5 revision](https://github.com/tomboyloychoy/csc-640-tamana-documentation/commit/2f74007)
+added the HW3 comparison and completed the site cleanup.
+
 ## AI assistance disclosure
 
 AI assistance through the **Copilot SDK in VS Code** and **OpenAI Codex** supported documentation
