@@ -6,9 +6,9 @@ weight: 2
 
 ## What to do and why
 
-Start with the responsibilities the system must support. Draw how a request moves from the browser to the API and database, then mark where validation, authorization, and persistence happen. Give related behavior a clear home. Apply a pattern when it addresses a recurring change or dependency, and record where the extra abstraction would add cost. [HW2 SOLID questions](https://github.com/nkuase/ase420/blob/main/module1/questions/3.%20SOLID/Q1.%20SOLID_SRP_OCP.md) / [SOLID slides](https://github.com/nkuase/ase420/blob/main/module1/pdf/3.%20SOLID/1.%20SOLID%20-%20SO.pdf)
+Start with the responsibilities the system must support. Draw how a request moves from the browser to the API and database, then mark where validation, authorization, and persistence happen. Give related behavior a clear home. Apply a pattern when it addresses a recurring change or dependency, and record where the extra abstraction would add cost. [SOLID slides](https://github.com/nkuase/ase420/blob/main/module1/pdf/3.%20SOLID/1.%20SOLID%20-%20SO.pdf)
 
-Use encapsulation to keep database session details behind a clear boundary. When a component needs a database session, passing it in makes that dependency visible and lets tests supply an isolated session. Keep the responsibility for opening and closing the session clear so callers can reason about its lifetime. [HW2 encapsulation and dependency injection questions](https://github.com/nkuase/ase420/blob/main/module1/questions/2.%20APIEC/Q4.%20Encapsulation_and_Dependency_Injection.md)
+Use encapsulation to keep database session details behind a clear boundary. When a component needs a database session, passing it in makes that dependency visible and lets tests supply an isolated session. Keep the responsibility for opening and closing the session clear so callers can reason about its lifetime. [Encapsulation and Dependency Injection lecture slides](https://github.com/nkuase/ase420/blob/main/module1/pdf/2.%20APIEC/04.%20Encapsulation%20and%20Dependency%20Injection.pdf)
 
 ### Try it with Tamana
 

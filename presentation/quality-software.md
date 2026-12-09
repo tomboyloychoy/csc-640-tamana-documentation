@@ -49,7 +49,7 @@ Nga Phan · CSC 640
 
 **Start with the need. Agree on a check before changing the code.**
 
-[HW2 requirements](https://github.com/nkuase/ase420/blob/main/module1/questions/2.%20APIEC/Q2.%20Requirements.md)
+[Requirements lecture slides](https://github.com/nkuase/ase420/blob/main/module1/pdf/2.%20APIEC/02.%20Requirements.pdf)
 
 ---
 

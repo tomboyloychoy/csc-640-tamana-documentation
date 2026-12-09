@@ -6,7 +6,7 @@ weight: 6
 
 ## What to do and why
 
-Automate the build and tests on a shared runner so a teammate can repeat the checks from a known revision. Keep a distinction between continuous integration, keeping a verified release ready for delivery, and automatically deploying a passing change. [HW2 Scrum and DevOps questions](https://github.com/nkuase/ase285/blob/main/module1/questions/2%20software%20process/Q2.%20scrum%20and%20devops.md)
+Automate the build and tests on a shared runner so a teammate can repeat the checks from a known revision. Continuous integration merges changes frequently and verifies them with automated builds and tests. Continuous delivery keeps verified changes ready to release whenever the team decides. Continuous deployment automatically releases changes that pass the pipeline. [Scrum and DevOps lecture slides](https://github.com/nkuase/ase285/blob/main/module1/pdf/2%20software%20process/2%20scrum%20and%20devops.pdf)
 
 ### Try it with Tamana
 
